@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Drummond Farms | The Apple Shack in Waterdown, Ontario</title>
+  <meta name="description" content="Sixth generation apple orchard in Waterdown, Ontario. Pick your apples from the bins at the Apple Shack, open all winter at 69 Concession 5 East. Call 905-689-4724.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1746A2">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23E0394B' d='M3 21C4 12 11 9 16 11c5-2 12 1 13 10z'/%3E%3Cpath fill='%2300963F' d='M9 3c6 0 8 3 8 7-5 0-8-2-8-7z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Shrikhand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=7">
+  <script>
+    // The page works as plain pictures and words. The peeling apple is added on top when the device welcomes it.
+    (function (h) {
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) { h.classList.add('still'); return; }
+      h.classList.add('motion');
+      try { var g = document.createElement('canvas').getContext('webgl2'); if (g) { h.classList.add('gl'); var x = g.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); } } catch (e) {}
+    })(document.documentElement);
+  </script>
+</head>
+<body>
+  <a class="skip" href="#shack">Skip to the apples</a>
+
+  <div class="veil" aria-hidden="true"><img src="img/logo.webp" width="700" height="450" alt=""></div>
+
+  <header class="bar">
+    <a class="mark" href="#top"><img src="img/logo.webp" width="700" height="450" alt="Drummond Farms, back to top"></a>
+    <nav id="nav" aria-label="Main">
+      <a href="#shack">Apples</a>
+      <a href="#year">Orchard year</a>
+      <a href="#more">Honey and pears</a>
+      <a href="#giving">Food banks</a>
+      <a href="#visit">Hours</a>
+    </nav>
+    <a class="call" href="tel:+19056894724"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 2.8 9.400 8 7.300 10.300c1.300 2.800 3.500 5 6.300 6.300l2.400-2.100 5.200 2.900c-.3 2.600-1.900 4-4.300 3.800C9.200 20.500 3.400 14.700 2.800 7.100 2.600 4.700 4 3.100 6.600 2.800Z"/></svg><span>905-689-4724</span></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open the menu"><i></i><i></i></button>
+  </header>
+
+  <main id="top">
+    <section class="stage" data-stage aria-label="Drummond Farms">
+      <div class="pin">
+        <h1 class="sr">Drummond Farms and the Apple Shack</h1>
+        <div class="label wide" data-label aria-hidden="true">
+          <svg viewBox="0 0 1600 620"><defs><path id="arcw" d="M60 520 Q800 40 1540 520"/></defs>
+            <g data-letters="arcw" data-size="206" data-text="Drummond Farms"></g></svg>
+        </div>
+        <div class="label tall" data-label aria-hidden="true">
+          <svg viewBox="0 0 390 170"><defs><path id="arc1" d="M14 148 Q195 62 376 148"/></defs>
+            <g data-letters="arc1" data-size="77" data-text="Drummond"></g></svg>
+        </div>
+        <img class="flat" src="img/bin-crimson-crisp.webp" width="640" height="400" alt="">
+        <canvas data-apple aria-hidden="true"></canvas>
+        <div class="label low" data-label aria-hidden="true">
+          <svg viewBox="0 0 250 120"><defs><path id="arc2" d="M14 70 Q125 112 236 70"/></defs><g data-letters="arc2" data-text="Farms"></g></svg>
+        </div>
+
+        <div class="beat b0 on" data-beat="0">
+          <p class="big">Sixth generation apple orchard in Waterdown, Ontario</p>
+          <img class="sign" src="img/sign.webp" width="345" height="446" alt="The hand painted Apple Shack sign, with a waving apple">
+        </div>
+        <div class="beat b1" data-beat="1">
+          <p class="big">Fresh fruit, straight from the farm, all year round</p>
+        </div>
+        <div class="beat b2" data-beat="2">
+          <p class="big">Six generations, one orchard</p>
+          <p>The Drummonds grow their own apples and sell them at the Apple Shack, right on Concession 5.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="shack" id="shack">
+      <div class="wrap">
+        <div class="intro">
+          <h2>Pick your apples from the bins</h2>
+          <p class="lede">The farm grows over 20 varieties, and you choose your own at the Apple Shack. Tap the ones you like and they go in the bag.</p>
+        </div>
+        <ul class="bins" data-bins></ul>
+      </div>
+      <div class="bag" data-bag>
+        <svg viewBox="0 0 120 132" aria-hidden="true"><g data-inbag></g><path fill="#C99257" d="M10 46l5 80c0 3 2 5 5 5h80c3 0 5-2 5-5l5-80-8 7-9-7-9 7-9-7-9 7-9-7-9 7-9-7-9 7-9-7-9 7z"/><path fill="#8C5C2B" opacity=".25" d="M88 48l4 83h8c3 0 5-2 5-5l5-80-8 7-9-7z"/><path fill="#E0394B" d="M40 96c1-11 11-15 20-12 9-3 19 1 20 12z"/><path fill="#00963F" d="M50 70c7 0 10 4 10 9-6 0-10-3-10-9z"/></svg>
+        <p data-list aria-live="polite">Your bag is empty.</p>
+        <button type="button" data-tip hidden>Empty it</button>
+        <a class="btn" href="tel:+19056894724">Call to ask what’s in today</a>
+      </div>
+    </section>
+
+    <section class="year" id="year" data-year>
+      <div class="row-pin">
+        <div class="row" data-row>
+          <div class="start"><h2>A year in the orchard</h2><p class="lede">In the farm’s own photos and clips.</p></div>
+          <article><div class="pic"><video muted loop playsinline preload="none" poster="vid/snow.jpg" data-src="vid/snow.mp4" aria-label="Bare apple trees in deep snow"></video></div><h3>December</h3><p>Pruning starts while the snow is down.</p></article>
+          <article><div class="pic"><img src="img/store.webp" width="720" height="960" loading="lazy" decoding="async" alt="Red apples fresh out of cold storage"></div><h3>January</h3><p>The controlled atmosphere storage opens and fresh varieties are back.</p></article>
+          <article class="broad"><div class="pic"><img src="img/blossom.webp" width="1440" height="1440" loading="lazy" decoding="async" alt="A bee flying to pink and white apple blossoms, its legs yellow with pollen"></div><h3>May</h3><p>Blossoms open and the bees put on their pollen pants.</p></article>
+          <article><div class="pic"><video muted loop playsinline preload="none" poster="vid/ginger.jpg" data-src="vid/ginger.mp4" aria-label="Wooden bins of Ginger Gold apples behind an old grey tractor"></video></div><h3>August</h3><p>Ginger Gold rolls in behind the old grey tractor.</p></article>
+          <article><div class="pic"><video muted loop playsinline preload="none" poster="vid/cortland.jpg" data-src="vid/cortland.mp4" aria-label="A tractor pulling bins of apples across the farm"></video></div><h3>September</h3><p>Cortland picking. Amazing for cooking and fresh eating.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="more" id="more">
+      <div class="wrap">
+        <div class="film"><video muted loop playsinline preload="none" poster="vid/shack.jpg" data-src="vid/shack.mp4" aria-label="Inside the Apple Shack: jars on wooden shelves, then bins of red and green apples"></video></div>
+        <div class="words">
+          <h2>There’s more in the shack</h2>
+          <dl>
+            <div><dt>Orchard honey</dt><dd>Orchard fresh, from apple blossom and wild flowers.</dd></div>
+            <div><dt>Bosc pears</dt><dd>On sale in the shack over the winter.</dd></div>
+            <div><dt>Winter greens and herbs</dt><dd>The farm’s new project, growing indoors all winter long. Ask what is ready.</dd></div>
+          </dl>
+          <blockquote><p>“I love getting my apples and pears from here.”</p><cite>Kylie Balogh, Google review</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="giving" id="giving">
+      <div class="wrap">
+        <div>
+          <p class="pounds"><b>4,000</b> pounds</p>
+          <h2>of apples given to local food banks this past season</h2>
+          <p class="lede">You buy a pound for the food bank drive and the farm matches it. On Giving Tuesday, shoppers bought another 930 pounds, and that was matched too. Drummond apples also go to schools across Hamilton with the Tastebuds nutrition program.</p>
+        </div>
+        <figure><img src="img/board.webp" width="1100" height="1100" loading="lazy" decoding="async" alt="The food bank drive whiteboard at the Apple Shack, with the pounds donated so far"></figure>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="flag"><video muted loop playsinline preload="none" poster="vid/flag.jpg" data-src="vid/flag.mp4" aria-label="The open flag flying in the snow outside the farm"></video></div>
+      <div class="wrap">
+        <div>
+          <h2>Open all winter</h2>
+          <p class="now" data-now></p>
+          <p class="where">69 Concession 5 East, Waterdown, Ontario</p>
+          <p class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Drummond+Farms+69+Concession+5+Rd+E+Waterdown+ON" target="_blank" rel="noopener">Get directions</a><a class="btn line" href="tel:+19056894724">Call 905-689-4724</a><a class="btn line" href="mailto:drummondbel@gmail.com">Email the farm</a></p>
+        </div>
+        <div class="times">
+          <table><caption>Regular hours</caption><tr><th scope="row">Monday to Friday</th><td>8 to 4:30</td></tr><tr><th scope="row">Saturday</th><td>10 to 4</td></tr><tr><th scope="row">Sunday</th><td>Closed</td></tr></table>
+          <table><caption>Summer hours, from June 1</caption><tr><th scope="row">Thursday and Friday</th><td>8 to 4:30</td></tr><tr><th scope="row">Saturday</th><td>10 to 4</td></tr></table>
+          <p>Closed December 25 to January 3. Open again January 4.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Drummond Farms, 69 Concession 5 East, Waterdown. <a href="https://www.instagram.com/drummondfarms/" target="_blank" rel="noopener">Instagram</a> and <a href="https://www.facebook.com/drummondapplefarm" target="_blank" rel="noopener">Facebook</a></p>
+    <p class="concept">Website concept by Hunter Alfonso, web designer in Millgrove. This is not the official Drummond Farms website.</p>
+  </footer>
+
+  <script src="js/lib/lenis-1.3.32.min.js"></script>
+  <script type="module" src="js/app.js?v=7"></script>
+</body>
+</html>
